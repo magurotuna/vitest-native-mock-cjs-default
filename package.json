@@ -7,7 +7,7 @@
     "test:runner": "VITEST_MODULE_RUNNER=1 vitest run"
   },
   "devDependencies": {
-    "picomatch": "4.0.3",
+    "picomatch": "4.0.7",
     "vitest": "5.1.2"
   }
 }

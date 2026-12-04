@@ -48,7 +48,7 @@ test passes.
 - `vitest.config.js`: The configuration. It sets
   `experimental.viteModuleRunner` to `false`, unless `VITEST_MODULE_RUNNER=1`.
 
-`picomatch` 4.0.3 is a CommonJS package. Its `index.js` file ends with
+`picomatch` 4.0.7 is a CommonJS package. Its `index.js` file ends with
 `module.exports = picomatch`.
 
 ## Versions tested
