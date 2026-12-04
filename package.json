@@ -1,0 +1,13 @@
+{
+  "name": "vitest-native-mock-cjs-default",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:runner": "VITEST_MODULE_RUNNER=1 vitest run"
+  },
+  "devDependencies": {
+    "picomatch": "4.0.3",
+    "vitest": "5.1.2"
+  }
+}
