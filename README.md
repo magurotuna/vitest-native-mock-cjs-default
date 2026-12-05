@@ -53,7 +53,8 @@ test passes.
 
 ## Versions tested
 
-I tested on 2026-12-05, on macOS (Apple silicon) with npm 11.19.0.
+I tested on 2026-12-05, on macOS (Apple silicon), with the npm version that
+comes with each Node.js version.
 
 | Vitest | Node.js | `npm test` | `npm run test:runner` |
 | --- | --- | --- | --- |
