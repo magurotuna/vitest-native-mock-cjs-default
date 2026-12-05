@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "test": "vitest run",
-    "test:runner": "VITEST_MODULE_RUNNER=1 vitest run"
+    "test:runner": "vitest run --experimental.viteModuleRunner"
   },
   "devDependencies": {
     "picomatch": "4.0.7",

@@ -23,7 +23,7 @@ The test passes. The default import `picomatch` is the function that the
 The test fails. The default import `picomatch` is `undefined`:
 
 ```text
- FAIL  cjs-default.test.js > default import of a mocked CommonJS package is a function
+ FAIL  cjs-default.test.js > default import of a mocked CommonJS package is the mocked function
 AssertionError: expected undefined to be type of 'function'
 
 Expected: "function"
@@ -36,17 +36,18 @@ Received: "undefined"
 npm run test:runner
 ```
 
-This script sets `VITEST_MODULE_RUNNER=1`. Then `vitest.config.js` sets
+This script runs `vitest run --experimental.viteModuleRunner`. The flag sets
 `experimental.viteModuleRunner` to `true`, which is the default value. The same
-test passes.
+test passes, and `picomatch("*.js")` returns `"mocked"`.
 
 ## Files
 
 - `cjs-default.test.js`: The test. It imports the default export of
   `picomatch`, and it mocks `picomatch` with
-  `vi.mock("picomatch", () => ({ default: () => "mocked" }))`.
+  `vi.mock("picomatch", () => ({ default: () => "mocked" }))`. It checks that
+  the default import is a function and that the function returns `"mocked"`.
 - `vitest.config.js`: The configuration. It sets
-  `experimental.viteModuleRunner` to `false`, unless `VITEST_MODULE_RUNNER=1`.
+  `experimental.viteModuleRunner` to `false`.
 
 `picomatch` 4.0.7 is a CommonJS package. Its `index.js` file ends with
 `module.exports = picomatch`.

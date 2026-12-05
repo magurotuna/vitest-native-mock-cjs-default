@@ -4,6 +4,7 @@ import { expect, test, vi } from "vitest"
 
 vi.mock("picomatch", () => ({ default: () => "mocked" }))
 
-test("default import of a mocked CommonJS package is a function", () => {
+test("default import of a mocked CommonJS package is the mocked function", () => {
   expect(picomatch).toBeTypeOf("function")
+  expect(picomatch("*.js")).toBe("mocked")
 })

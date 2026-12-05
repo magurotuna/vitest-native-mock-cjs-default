@@ -1,9 +1,9 @@
-// `npm test` turns off the Vite module runner.
-// `npm run test:runner` sets VITEST_MODULE_RUNNER=1 and keeps the default module runner.
+// `npm run test:runner` turns the module runner on again with
+// `--experimental.viteModuleRunner`.
 export default {
   test: {
     experimental: {
-      viteModuleRunner: process.env.VITEST_MODULE_RUNNER === "1",
+      viteModuleRunner: false,
     },
   },
 }
